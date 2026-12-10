@@ -1,6 +1,6 @@
 import express, { json } from "express";
 import cors from "cors";
-import gql from "graphql-tag";
+import { gql } from "graphql-tag";
 import { ApolloServer } from "@apollo/server";
 import { buildSubgraphSchema } from "@apollo/subgraph";
 import { expressMiddleware } from "@as-integrations/express5";
@@ -26,7 +26,7 @@ const typeDefs = gql(
   })
 );
 
-const schema = buildSubgraphSchema({ typeDefs, resolvers });
+const schema = buildSubgraphSchema([{ typeDefs, resolvers }]);
 const server = new ApolloServer({
   schema,
 });
