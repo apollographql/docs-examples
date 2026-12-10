@@ -5,9 +5,8 @@ import express from 'express';
 import { createServer } from 'http';
 import { makeExecutableSchema } from '@graphql-tools/schema';
 import { WebSocketServer } from 'ws';
-import { useServer } from 'graphql-ws/lib/use/ws';
+import { useServer } from 'graphql-ws/use/ws';
 import { PubSub } from 'graphql-subscriptions';
-import bodyParser from 'body-parser';
 import cors from 'cors';
 
 const PORT = 4000;
@@ -36,7 +35,7 @@ const resolvers = {
   },
   Subscription: {
     numberIncremented: {
-      subscribe: () => pubsub.asyncIterator(['NUMBER_INCREMENTED']),
+      subscribe: () => pubsub.asyncIterableIterator(['NUMBER_INCREMENTED']),
     },
   },
 };
@@ -78,7 +77,7 @@ const server = new ApolloServer({
 });
 
 await server.start();
-app.use('/graphql', cors<cors.CorsRequest>(), bodyParser.json(), expressMiddleware(server));
+app.use('/graphql', cors<cors.CorsRequest>(), express.json(), expressMiddleware(server));
 
 // Now that our HTTP server is fully set up, actually listen.
 httpServer.listen(PORT, () => {
