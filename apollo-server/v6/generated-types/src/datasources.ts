@@ -1,6 +1,6 @@
 // Use our automatically generated Book and AddBookMutationResponse types
 // for type safety in our data source class
-import { AddBookMutationResponse, Book } from "./__generated__/resolvers-types";
+import { AddBookMutationResponse, Book } from "./__generated__/resolvers-types.js";
 
 const BooksDB: Omit<Required<Book>, "__typename">[] = [
   {

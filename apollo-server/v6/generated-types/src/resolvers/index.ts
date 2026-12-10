@@ -1,4 +1,4 @@
-import { Resolvers } from "../__generated__/resolvers-types";
+import { Resolvers } from "../__generated__/resolvers-types.js";
 import Query from "./queries.js";
 import Mutation from "./mutations.js";
 
