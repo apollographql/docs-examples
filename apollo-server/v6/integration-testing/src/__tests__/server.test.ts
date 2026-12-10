@@ -1,5 +1,7 @@
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+
 // we import a function that we wrote to create a new instance of Apollo Server
-import { createApolloServer } from '../server';
+import { createApolloServer } from '../server.js';
 
 // we'll use supertest to test our server
 import request from 'supertest';

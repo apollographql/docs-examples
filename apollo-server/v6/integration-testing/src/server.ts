@@ -13,7 +13,7 @@ export const typeDefs = `
 // Resolver map
 export const resolvers = {
   Query: {
-    hello: (_, { name }) => `Hello ${name}!`,
+    hello: (_: unknown, { name }: { name?: string | null }) => `Hello ${name}!`,
   },
 };
 
