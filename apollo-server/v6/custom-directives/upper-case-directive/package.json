@@ -1,5 +1,5 @@
 {
-  "name": "as5-custom-directives-example",
+  "name": "as6-custom-directives-example",
   "version": "1.0.0",
   "description": "An example of creating a custom directive",
   "main": "dist/index.js",
@@ -13,13 +13,13 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@apollo/server": "^5.0.0",
-    "@graphql-tools/schema": "^10.0.0",
-    "@graphql-tools/utils": "^10.0.0",
-    "graphql": "^16.11.0",
-    "typescript": "^5.8.0"
+    "@apollo/server": "^6.0.0-alpha.0",
+    "@graphql-tools/schema": "^11.0.0",
+    "@graphql-tools/utils": "^13.0.0",
+    "graphql": "^17.1.0",
+    "typescript": "^6.0.0"
   },
   "devDependencies": {
-    "@types/node": "^20.19.0"
+    "@types/node": "^22.18.0"
   }
 }

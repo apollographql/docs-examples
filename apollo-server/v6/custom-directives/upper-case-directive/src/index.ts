@@ -2,7 +2,7 @@ import { ApolloServer } from '@apollo/server';
 import { startStandaloneServer } from '@apollo/server/standalone';
 import { makeExecutableSchema } from '@graphql-tools/schema';
 import { mapSchema, getDirective, MapperKind } from '@graphql-tools/utils';
-import { defaultFieldResolver } from 'graphql';
+import { defaultFieldResolver, type GraphQLSchema } from 'graphql';
 
 // Our GraphQL schema
 const typeDefs = `#graphql
@@ -25,7 +25,7 @@ const resolvers = {
 // This function takes in a schema and adds upper-casing logic
 // to every resolver for an object field that has a directive with
 // the specified name (we're using `upper`)
-function upperDirectiveTransformer(schema, directiveName) {
+function upperDirectiveTransformer(schema: GraphQLSchema, directiveName: string) {
   return mapSchema(schema, {
     // Executes once for each object field in the schema
     [MapperKind.OBJECT_FIELD]: (fieldConfig) => {
