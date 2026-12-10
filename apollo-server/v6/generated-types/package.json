@@ -15,7 +15,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@apollo/server": "^6.0.0-alpha.0",
+    "@apollo/server": "^6.0.0",
     "graphql": "^17.1.0",
     "graphql-tag": "^2.12.7",
     "typescript": "^6.0.0"

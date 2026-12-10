@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@apollo/server": "^6.0.0-alpha.0",
+    "@apollo/server": "^6.0.0",
     "@graphql-tools/schema": "^11.0.0",
     "@graphql-tools/utils": "^13.0.0",
     "graphql": "^17.1.0",

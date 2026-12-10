@@ -11,8 +11,8 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@apollo/server": "^6.0.0-alpha.0",
-    "@as-integrations/express5": "^2.0.0-alpha.0",
+    "@apollo/server": "^6.0.0",
+    "@as-integrations/express5": "^2.0.0",
     "@graphql-tools/schema": "^11.0.0",
     "cors": "^2.8.5",
     "express": "^5.0.0",
